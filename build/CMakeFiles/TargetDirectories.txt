@@ -1,0 +1,3 @@
+/home/zqy/Codes/memory_pool/build/CMakeFiles/MemoryPoolTest.dir
+/home/zqy/Codes/memory_pool/build/CMakeFiles/edit_cache.dir
+/home/zqy/Codes/memory_pool/build/CMakeFiles/rebuild_cache.dir
